@@ -22,7 +22,7 @@ const Navbar = () => {
                                 className="cursor-pointer"
                             >
                                 <img
-                                    src="https://i.pravatar.cc/40?img=1"
+                                    src="https://i.pravatar.cc/40?img=13"
                                     alt="User"
                                     className="w-10 h-10 rounded-full object-cover"
                                 />
